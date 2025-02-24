@@ -7,10 +7,8 @@ Welcome to the **Simple API Router** Wiki! This documentation provides an in-dep
 ## Table of Contents
 - [Installation](Installation)
 - [Usage](Usage)
-- [API Documentation](API-Documentation)
 - [Generating API Clients](Generating-API-Clients)
 - [Contributing](Contributing)
-- [License](License)
 
 ---
 
